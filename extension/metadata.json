@@ -1,0 +1,6 @@
+{
+  "uuid": "app-folder-fix@kalenig.github.io",
+  "name": "App Folder Fix",
+  "description": "Ends an app's drag properly in a folder that closes meanwhile, so its pages don't get stuck.",
+  "shell-version": ["51"]
+}
